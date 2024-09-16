@@ -29,7 +29,7 @@ The list of commands available until now can be found below. This commands can b
 * `set_zero_suppression sampa channel threshold` (Set the zero suppression threshold for each channel)
 * `pedestal_subtraction sampa channel threshold` (Set the zero suppression offset for each channels)
 * `set_all_sampas` (Generic broadcast command)
-* `pretrigger (Number of pre-samples (Pre-trigger delay), max 192)
+* `pretrigger (Number of pre-samples - latency, max 192)
 
 The SAMPA still has a large list of registers not yet implemented in the software, but they can be accessed using the same logic via I2C. To consult this list, refer to the specific chip manual.
 
