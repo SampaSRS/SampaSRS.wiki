@@ -25,4 +25,4 @@ Open another terminal and execute `sampa_gui` to acquire data. You can choose to
 
 Start the acquisition in the `sampa_control` terminal using the command `start` 
 
-* The list of registers available until now in the code can be found [here](./acquisition/sampa_registers)
+* The list of registers available until now in the code can be found [here](./sampa_registers)
