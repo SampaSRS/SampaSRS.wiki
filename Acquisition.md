@@ -25,7 +25,7 @@ Open another terminal and execute `sampa_gui` to acquire data. You can choose to
 
 Start the acquisition in the `sampa_control` terminal using the command `start` 
 
-### List of commands 
+## List of commands 
 
 The list of commands available until now can be found below. This commands can be added to a _config.txt_ file.
 
