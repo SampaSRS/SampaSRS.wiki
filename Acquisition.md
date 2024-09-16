@@ -14,7 +14,7 @@ The file _config.txt_ contains the different I2C commands to configure each SAMP
 
 ### List of commands 
 
-The list of commands available until now can be found below. This commands can be added to a _config.txt_ file.
+The list of commands available until now can be found below. This commands can be added to a _config.txt_ file. Several commands require arguments to 
 
 * `start/stop` (start or stop the data transmission by SAMPA)
 * `reset_fec` (reset the Front-End Card)
