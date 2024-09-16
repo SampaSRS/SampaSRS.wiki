@@ -4,6 +4,6 @@ Welcome to the SampaSRS wiki!
 
 [Acquisition](./acquisition)
 
-* The list of registers can be found [here](./sampa_registers)
+* The list of registers available until now in the code can be found [here](./sampa_registers)
 
 [Processing data](./processing_data)
