@@ -1,5 +1,5 @@
 Welcome to the SampaSRS wiki!
 
-[Sampa Features](./Page-1)
+[Sampa Features](./features)
 
-[Running the Acquisition](./Page-2)
+[Running the Acquisition](./acquisition)
