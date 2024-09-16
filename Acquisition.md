@@ -24,7 +24,7 @@ The list of commands available until now can be found below. This commands can b
 * `trigger_2.5khz` (2.5 kHz internal trigger)
 * `trigger_external` (External trigger provided by the FEC - uses SRS NIM signal)
 * `trigger_freq freq` (Constant trigger with at selected freq)
-* `word_length _samples_` (Number of samples sent by each channel after a trigger)
+* `word_length arg:samples` (Number of samples sent by each channel after a trigger)
 * `zero_suppression threshold` (Broadcast the same zero suppression threshold for all channels)
 * `set_zero_suppression sampa channel threshold` (Set the zero suppression threshold for each channel)
 * `pedestal_subtraction sampa channel threshold` (Set the zero suppression offset for each channels)
