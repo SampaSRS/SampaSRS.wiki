@@ -1,6 +1,6 @@
 Welcome to the SampaSRS wiki!
 
-[The Sampa chip](./sampa_asic)
+[The Sampa chip](./The-SAMPA-ASIC)
 
 [Acquisition](./acquisition)
 
