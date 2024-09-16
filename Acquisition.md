@@ -24,3 +24,5 @@ Open another terminal and execute `sampa_gui` to acquire data. You can choose to
     sudo ./sampa_gui
 
 Start the acquisition in the `sampa_control` terminal using the command `start` 
+
+The list of registers can be found here 
