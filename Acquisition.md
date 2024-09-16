@@ -1,8 +1,6 @@
-## Acquisition
-
 Here you can find details regarding the system setup.
 
-### Configuring the acquisition 
+## Configuring the acquisition 
 
 Two different files are used to configure the acquisition:
 
@@ -15,7 +13,7 @@ Inside this file global directories and configuration files are defined, such as
 The file _config.txt_ contains the different I2C commands to configure each SAMPA. An example is provided but different applications will have different configuration files. The complete list of commands and addresses can also be found at `include/sampasrs/slow_control.hpp`.
 
 
-### Running the acquisition
+## Running the acquisition
 
 To start an acquisition first configure the system using `sampa_control`. 
 
