@@ -16,20 +16,20 @@ The file _config.txt_ contains the different I2C commands to configure each SAMP
 
 The list of commands available until now can be found below. This commands can be added to a _config.txt_ file.
 
-* start/stop (start or stop the data transmission by SAMPA)
-* reset_fec (
-* reset_sampas
-* reset_sampasHigh
-* trigger_1hz
-* trigger_2.5khz
-* trigger_external
-* trigger_freq (Constant trigger with at selected freq)
-* word_length
-* zero_suppression threshold (Broadcast the same zero suppression threshold for all channels)
-* set_zero_suppression sampa channel threshold (Set the zero suppression threshold for each channel)
-* pedestal_subtraction sampa channel threshold (Set the zero suppression offset for each channels)
-* set_all_sampas (Generic command broadcast)
-* pretrigger (Number of pre-samples (Pre-trigger delay), max 192)
+* `start/stop` (start or stop the data transmission by SAMPA)
+* `reset_fec` (
+* `reset_sampas`
+* `reset_sampasHigh`
+* `trigger_1hz`
+* `trigger_2.5khz`
+* `trigger_external`
+* `trigger_freq` (Constant trigger with at selected freq)
+* `word_length`
+* `zero_suppression threshold` (Broadcast the same zero suppression threshold for all channels)
+* `set_zero_suppression sampa channel threshold (Set the zero suppression threshold for each channel)
+* `pedestal_subtraction sampa channel threshold` (Set the zero suppression offset for each channels)
+* `set_all_sampas` (Generic broadcast command)
+* `pretrigger (Number of pre-samples (Pre-trigger delay), max 192)
 
 The SAMPA still has a large list of registers not yet implemented in the software, but they can be accessed using the same logic via I2C. To consult this list, refer to the specific chip manual.
 
