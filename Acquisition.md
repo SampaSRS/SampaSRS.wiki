@@ -12,20 +12,7 @@ Inside this file global directories and configuration files are defined, such as
 
 The file _config.txt_ contains the different I2C commands to configure each SAMPA. An example is provided but different applications will have different configuration files. The list of commands and addresses can also be found below and at `include/sampasrs/slow_control.hpp`.
 
-
-## Running the acquisition
-
-To start an acquisition first configure the system using `sampa_control`. 
-
-    ./sampa_control config.txt
-
-Open another terminal and execute `sampa_gui` to acquire data. You can choose to save the file or not. 
-
-    sudo ./sampa_gui
-
-Start the acquisition in the `sampa_control` terminal using the command `start` 
-
-## List of commands 
+### List of commands 
 
 The list of commands available until now can be found below. This commands can be added to a _config.txt_ file.
 
@@ -46,5 +33,19 @@ The list of commands available until now can be found below. This commands can b
 * pretrigger
 
 The SAMPA still has a large list of registers not yet implemented in the software, but they can be accessed using the same logic via I2C. To consult this list, refer to the specific chip manual.
+
+
+## Running the acquisition
+
+To start an acquisition first configure the system using `sampa_control`. 
+
+    ./sampa_control config.txt
+
+Open another terminal and execute `sampa_gui` to acquire data. You can choose to save the file or not. 
+
+    sudo ./sampa_gui
+
+Start the acquisition in the `sampa_control` terminal using the command `start` 
+
 
 
