@@ -10,7 +10,7 @@ Inside this file global directories and configuration files are defined, such as
 
 - config.txt
 
-The file _config.txt_ contains the different I2C commands to configure each SAMPA. An example is provided but different applications will have different configuration files. The list of commands and addresses can also be found below and at `include/sampasrs/slow_control.hpp`.
+The file _config.txt_ contains the different I2C commands to configure each SAMPA. An example is provided but different applications will have different configuration files. The list of commands and registers can be found below and at `include/sampasrs/slow_control.hpp`.
 
 ### List of commands 
 
