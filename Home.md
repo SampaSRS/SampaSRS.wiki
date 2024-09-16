@@ -4,4 +4,4 @@ Welcome to the SampaSRS wiki!
 
 [Acquisition](./acquisition)
 
-[Processing data](./processing_data)
+[Processing data](./Processing_data)
