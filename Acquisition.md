@@ -17,14 +17,14 @@ The file _config.txt_ contains the different I2C commands to configure each SAMP
 The list of commands available until now can be found below. This commands can be added to a _config.txt_ file.
 
 * `start/stop` (start or stop the data transmission by SAMPA)
-* `reset_fec` (
-* `reset_sampas`
-* `reset_sampasHigh`
-* `trigger_1hz`
-* `trigger_2.5khz`
-* `trigger_external`
+* `reset_fec` (reset the Front-End Card)
+* `reset_sampas`(default reset for the chips - clear all configs and set the same initial timestamp)
+* `reset_sampasHigh` (reset with different logic level - used just for tests)
+* `trigger_1hz` (1 Hz internal trigger)
+* `trigger_2.5khz` (2.5 kHz internal trigger)
+* `trigger_external` (External trigger provided by the FEC - uses SRS NIM signal)
 * `trigger_freq` (Constant trigger with at selected freq)
-* `word_length`
+* `word_length` (Number of samples sent by each channel after a trigger)
 * `zero_suppression threshold` (Broadcast the same zero suppression threshold for all channels)
 * `set_zero_suppression sampa channel threshold (Set the zero suppression threshold for each channel)
 * `pedestal_subtraction sampa channel threshold` (Set the zero suppression offset for each channels)
