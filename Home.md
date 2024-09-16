@@ -1,5 +1,5 @@
 Welcome to the SampaSRS wiki!
 
-[Sampa Features](./features)
+[The Sampa chip](./sampa_asic)
 
-[Running the Acquisition](./acquisition)
+[Acquisition](./acquisition)
