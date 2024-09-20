@@ -24,7 +24,7 @@ Notice that this clustering is yet not optimized and works only for a specific 1
 
 The data decoded is stored in a ROOT [TTree](https://root.cern.ch/doc/master/classTTree.html) file. Inside the directory `root_examples` you will find ways to access the data. Using it you can build your own algorithms to work with data.
 
-
+`
   TFile file(file_name.data(), "READ");
   TTreeReader reader("waveform", &file);
   TTreeReaderValue<std::vector<std::vector<short>>> words(reader, "words"); // template type must match datatype
@@ -42,3 +42,4 @@ int event_id = 0;
 }
 }
 }
+`
