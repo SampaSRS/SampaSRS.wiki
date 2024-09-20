@@ -31,6 +31,7 @@ The data decoded is stored in a ROOT [TTree](https://root.cern.ch/doc/master/cla
      TTreeReaderArray<short> sampa(reader, "sampa"); //vector with the SAMPA ID
      TTreeReaderArray<short> channel(reader, "channel"); //vector with the channel ID
      TTreeReaderValue<std::vector<std::vector<short>>> words(reader, "words"); // vector of vectors (with word info)
+     TTreeReaderArray<double> x(reader, "x"); //vector with the geometry position of the channel
  
       int event_id = 0;
       while (reader.Next())  //read all events in file
