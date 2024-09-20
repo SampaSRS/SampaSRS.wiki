@@ -8,7 +8,7 @@ To create the pedestal files to configure zero suppression runs use the followin
 
     ./create_pedestal file_with_baselines.root
 
-In the future this feature may be automated :tired_face: :neutral_face:
+In the future this feature may be automated :neutral_face:
 
 You will find that along with a text file containing the pedestal information, a graph and a small calculation to check integrity was made. 
 
