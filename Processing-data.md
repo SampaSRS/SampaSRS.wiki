@@ -24,22 +24,24 @@ Notice that this clustering is yet not optimized and works only for a specific 1
 
 The data decoded is stored in a ROOT [TTree](https://root.cern.ch/doc/master/classTTree.html) file. Inside the directory `root_examples` you will find ways to access the data. Using it you can build your own algorithms to work with data.
 
-`
-  TFile file(file_name.data(), "READ");
-  TTreeReader reader("waveform", &file);
-  TTreeReaderValue<std::vector<std::vector<short>>> words(reader, "words"); // template type must match datatype
-  TTreeReaderArray<short> sampa(reader, "sampa");
-  TTreeReaderArray<short> channel(reader, "channel");
-  TTreeReaderArray<double> x(reader, "x");
+
+
+     TTreeReader reader("waveform", &file); 
+     
+     TTreeReaderArray<short> sampa(reader, "sampa"); //vector with the SAMPA ID
+     TTreeReaderArray<short> channel(reader, "channel"); //vector with the channel ID
+     TTreeReaderValue<std::vector<std::vector<short>>> words(reader, "words"); // vector of vectors (with word info)
  
-int event_id = 0;
-  while (reader.Next()) {
-    auto& event_words = *words;
-    for (size_t i = 0; i < event_words.size(); ++i) {
-      gl_chn = 32*sampa[i]+channel[i];
-      for (size_t j = 2; j < 25; ++j) { //pico está +- entre 0 e 25   
-            event_words[i][j]
-}
-}
-}
-`
+      int event_id = 0;
+      while (reader.Next())  //read all events in file
+      {
+       auto& event_words = *words;
+       for (size_t i = 0; i < event_words.size(); ++i)  //this loop over the active channels
+       {
+        gl_chn = 32*sampa[i]+channel[i];
+        for (size_t j = 2; j < event_words[i].size(); ++j) //this loop over the waveform of a active channel
+         { 
+         event_words[i][j];
+         }
+        }
+      }
