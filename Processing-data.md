@@ -1,8 +1,14 @@
 # Data decoder
 
-The data processing chain starts with `sampa_decoder`. Use it to process _.raw_ files into _.root_ TTres. To create the pedestal files for non-zero suppression runs (this is the only feature available at the moment - zero suppression runs under construction :hammer_and_wrench:) run the following command:
+The data processing chain starts with `sampa_decoder`. Use it to process _.raw_ files into _.root_ TTres:
 
-    ./sampa_decoder pedestal_file.raw
+    ./sampa_decoder file.raw
+
+To create the pedestal files to configure zero suppression runs use the following command:
+
+    ./create_pedestal file_with_baselines.root
+
+In the future this feature may be automated :tired_face:
 
 You will find that along with a text file containing the pedestal information, a graph and a small calculation to check integrity was made. 
 
