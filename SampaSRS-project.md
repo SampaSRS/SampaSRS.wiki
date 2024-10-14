@@ -1,6 +1,6 @@
 # The SAMPA ASIC
 
-The SAMPA chip is an ASIC (Application Specific Integrated Circuit) developed at the Integrated Systems Laboratory (LSI) of the USP Polytechnic School (POLI) to serve the TPC and the Muon Chambers (MCH) of the ALICE experiment, operating at CERN. 
+The SAMPA chip is an Application Specific Integrated Circuit (ASIC) developed by the Integrated Systems Laboratory (LSI) of the USP Polytechnic School (POLI) and the HEPIC group to serve the TPC and the Muon Chambers (MCH) of the ALICE experiment. 
 
 # SRS
 
