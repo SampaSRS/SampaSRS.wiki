@@ -30,8 +30,10 @@ The list of commands available until now can be found below. This commands can b
 * `pedestal_subtraction arg:sampa channel threshold` (Set the zero suppression offset for each channels)
 * `set_all_sampas` (Generic broadcast command)
 * `pretrigger arg:samples` (Number of pre-samples - latency, max 192)
+* `reduce_links arg: 17` (Reduce the numbers of output links for operation with multiple hybrids)
 
 The SAMPA still has a large list of registers not yet implemented in the software, but they can be accessed using the same logic via I2C. To consult this list, refer to the specific chip manual.
+
 
 
 ## Running the acquisition
@@ -45,6 +47,9 @@ Open another terminal and execute `sampa_gui` to acquire data. You can choose to
     sudo ./sampa_gui
 
 Start the acquisition in the `sampa_control` terminal using the command `start` 
+
+Hardware configuration:
+
 
 
 
