@@ -67,7 +67,12 @@ Switchs
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 320  | 20  | high | high | low |
 | 320  | 10  | high | high | high |
-| 320  | 05  | high | low | low |
+| 320  | 05  | high | low | high |
+| 160  | 20  | low | high | low |
+| 160  | 10  | low | high | high |
+| 160  | 05  | high | low | low |
+| 080  | 10  | low | low | high |
+| 080  | 05  | low | low | low |
 
 
 Transmission line - Emphasis
