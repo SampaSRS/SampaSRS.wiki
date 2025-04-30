@@ -52,10 +52,16 @@ Start the acquisition in the `sampa_control` terminal using the command `start`
 
 ### Hybrid
 Switchs
-| First Header  | Second Header |
+| Polatiry  | POL |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Positive  | low  |
+| Negative  | high  |
+
+| Gain  | Shaping time | CTS | CG0 | CG1 |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 30 mV/fC  | 160 ns  | low | high | high |
+| 20 mV/fC  | 160 ns  | low | low | high |
+| 4 mV/fC  | 300 ns  | high | low | low |
 
 
 Transmission line - Emphasis
