@@ -51,9 +51,11 @@ Start the acquisition in the `sampa_control` terminal using the command `start`
 ## Hardware configuration:
 
 ### Hybrid
-Switch configuration on the hybrid board: 
+If you are looking at the hybrid board with the SW1 switch facing up, you will see the following configuration (POL is the first switch close to the SW1 footprint):
 
-POL | CTS | CG0 | CG1 | clkcfg[0] | clkcfg[1] | clkcfg[4] | HADD2 | HADD3
+
+|POL | CTS | CG0 | CG1 | clkcfg[0] | clkcfg[1] | clkcfg[4] | HADD2 | HADD3|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 
 | Polatiry  | POL |
 | ------------- | ------------- |
