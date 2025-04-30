@@ -52,7 +52,13 @@ Start the acquisition in the `sampa_control` terminal using the command `start`
 
 ### Hybrid
 Switchs
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
+
+Transmission line - Emphasis
 Depending on the length of the transmission line of the differential signal pairs some modifications may be made to the hybrids to achieve communication (modifications should be made at your own risk). Resistors R185 and R186 (numbers for hybrid V3 - both 0Ω) adjust the emphasis of the multiplexer.
 
 
