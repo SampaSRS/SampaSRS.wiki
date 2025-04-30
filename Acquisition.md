@@ -74,6 +74,12 @@ Switchs
 | 080  | 10  | low | low | high |
 | 080  | 05  | low | low | low |
 
+| HADD_2 | HADD_3 | SAMPAs |
+| ------------- | ------------- |
+| 0 | 0 | [0-3]  |
+| 1 | 0 | [4-7]  |
+| 0 | 1 | [8-11]  |
+| 1 | 1 | [12-15]  |
 
 Transmission line - Emphasis
 Depending on the length of the transmission line of the differential signal pairs some modifications may be made to the hybrids to achieve communication (modifications should be made at your own risk). Resistors R185 and R186 (numbers for hybrid V3 - both 0Ω) adjust the emphasis of the multiplexer.
