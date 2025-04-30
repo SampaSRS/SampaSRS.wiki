@@ -51,7 +51,10 @@ Start the acquisition in the `sampa_control` terminal using the command `start`
 ## Hardware configuration:
 
 ### Hybrid
-Switch configuration on the hybrid board: POL | CTS | CG0 | CG1 | clk_config[0] | clk_config[1] | clk_config[4] | HADD_2 | HADD_3
+Switch configuration on the hybrid board: 
+
+POL | CTS | CG0 | CG1 | clkcfg[0] | clkcfg[1] | clkcfg[4] | HADD2 | HADD3
+
 | Polatiry  | POL |
 | ------------- | ------------- |
 | Positive  | low  |
