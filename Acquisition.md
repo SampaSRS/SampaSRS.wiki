@@ -51,7 +51,7 @@ Start the acquisition in the `sampa_control` terminal using the command `start`
 ## Hardware configuration:
 
 ### Hybrid
-Switchs
+Switch configuration on the hybrid board: POL | CTS | CG0 | CG1 | clk_config[0] | clk_config[1] | clk_config[4] | HADD_2 | HADD_3
 | Polatiry  | POL |
 | ------------- | ------------- |
 | Positive  | low  |
@@ -76,10 +76,10 @@ Switchs
 
 | HADD_2 | HADD_3 | SAMPAs |
 | ------------- | ------------- | ------------- |
-| 0 | 0 | [0-3]  |
-| 1 | 0 | [4-7]  |
-| 0 | 1 | [8-11]  |
-| 1 | 1 | [12-15]  |
+| low | low | [0-3]  |
+| high | low | [4-7]  |
+| low | high | [8-11]  |
+| high | high | [12-15]  |
 
 Transmission line - Emphasis
 Depending on the length of the transmission line of the differential signal pairs some modifications may be made to the hybrids to achieve communication (modifications should be made at your own risk). Resistors R185 and R186 (numbers for hybrid V3 - both 0Ω) adjust the emphasis of the multiplexer.
