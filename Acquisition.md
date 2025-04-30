@@ -63,6 +63,12 @@ Switchs
 | 20 mV/fC  | 160 ns  | low | low | high |
 | 4 mV/fC  | 300 ns  | high | low | low |
 
+| clkSO (MHz)  | ADC sampling (MHz) | clk_config[0] | clk_config[1] | clk_config[4] |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 320  | 20  | high | high | low |
+| 320  | 10  | high | high | high |
+| 320  | 05  | high | low | low |
+
 
 Transmission line - Emphasis
 Depending on the length of the transmission line of the differential signal pairs some modifications may be made to the hybrids to achieve communication (modifications should be made at your own risk). Resistors R185 and R186 (numbers for hybrid V3 - both 0Ω) adjust the emphasis of the multiplexer.
